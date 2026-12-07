@@ -16,3 +16,4 @@ pdfplumber
 pymupdf4llm
 docling
 langchain-chroma
+langgraph-checkponint-postgres
